@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MyPets</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="./node_modules/bootstrap/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Your Compiled CSS -->
+    <link href="./css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">MyPets</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <button
+            class="btn btn-outline-secondary me-2"
+            data-bs-theme-value="light"
+          >
+            Light
+          </button>
+          <button class="btn btn-dark" data-bs-theme-value="dark">Dark</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="container py-5">
+      <h1 class="text-center mb-5">Our Lovely Animals</h1>
+
+      <div class="row g-4">
+        <!-- DOG CARD -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="./images/puppies.webp" class="card-img-top" alt="Dogs" />
+            <div class="card-body">
+              <h5 class="card-title">Dogs</h5>
+              <p class="card-text">
+                Friendly and loyal puppies that love playing and running.
+              </p>
+              <button class="btn btn-primary w-100">Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CAT CARD -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="./images/Cat.jpg" class="card-img-top" alt="Cats" />
+            <div class="card-body">
+              <h5 class="card-title">Cats</h5>
+              <p class="card-text">
+                Cute and calm kittens that enjoy relaxing indoors.
+              </p>
+              <button class="btn btn-primary w-100">Learn More</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PENGUIN CARD -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="./images/penguins.jpg"
+              class="card-img-top"
+              alt="Penguins"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Penguins</h5>
+              <p class="card-text">
+                Adorable penguins that thrive in cold environments.
+              </p>
+              <button class="btn btn-primary w-100">Learn More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-body-tertiary text-center py-3 mt-5">
+      <p class="mb-0">© 2026 MyPets | Bootstrap & Sass Lab</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Dark Mode Toggle -->
+    <script src="./js/darkmodetoggle.js"></script>
+  </body>
+</html>

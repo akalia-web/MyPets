@@ -1,0 +1,80 @@
+// ===============================
+// CUSTOM BOOTSTRAP VARIABLES
+// (Must be BEFORE Bootstrap import)
+// ===============================
+
+$primary: #4e73df;
+$border-radius: 1rem;
+$card-border-radius: 1rem;
+$btn-border-radius: 0.75rem;
+
+// ===============================
+// IMPORT BOOTSTRAP
+// ===============================
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+// ===============================
+// GLOBAL STYLES
+// ===============================
+
+body {
+  background-color: #f8f9fa;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+// ===============================
+// CARD STYLING
+// ===============================
+
+.card {
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+// ===============================
+// BUTTON IMPROVEMENT
+// ===============================
+
+.btn {
+  font-weight: 500;
+}
+
+// ===============================
+// FOOTER
+// ===============================
+
+footer {
+  font-size: 0.9rem;
+}
+
+// ===============================
+// DARK MODE ENHANCEMENT
+// ===============================
+
+[data-bs-theme="dark"] {
+  background-color: #121212;
+
+  .card {
+    background-color: #1e1e1e;
+    color: white;
+  }
+
+  footer {
+    background-color: #1e1e1e;
+  }
+}
